@@ -1,0 +1,32 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.24404967",
+  "concept_doi": "10.5281/zenodo.24404920",
+  "base_archive_sha256": "d4479e76f4cda58c9ba9d92592af10804b17dbcd0c0fbeae6ad55dd602c331a7",
+  "editor": "Chu, Chen-Yu",
+  "scope": "This edition records targeted AI review of the cited images with earlier readings visible. The original review logs are historical. No human verification or accuracy assessment is claimed.",
+  "position_convention": "Zero-based Unicode code points in the indicated unit of the preceding edition. End excluded. Image regions give the approximate context in pixels from the upper left as [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 20,
+      "unit": "f20-r-c03",
+      "start": 5,
+      "end": 6,
+      "before": "脈",
+      "after": "脉",
+      "decision": "採用",
+      "reason": "「之」下字從月，右部見永形，依底本保留「脉」字形。",
+      "source_image_sha256": "cc6d584a590fae9ed2fffdbec7eac12ee2dd9daf18155b09a06edbe365d3a7cc",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00003851%2FRB00003851_00020_0.ptif/full/2000,/0/default.jpg",
+      "bbox_xyxy": [
+        1426,
+        329,
+        1524,
+        1174
+      ],
+      "base_frame_sha256": "cc6d584a590fae9ed2fffdbec7eac12ee2dd9daf18155b09a06edbe365d3a7cc"
+    }
+  ]
+}
